@@ -18,3 +18,9 @@
     padding: 70px;
     position: relative;
 }
+.gradpic {
+  height: 550px;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+}

@@ -65,6 +65,13 @@ const SectionSkills = () => {
             { src: "/img/icons/Express.svg", label: "Express.js", href: "https://expressjs.com/" },
           ], 14)}
         </ul>
+        <ul>
+          {renderSkillList([
+            { src: "/img/icons/n8n.svg", label: "N8N", href: "https://n8n.io/" },
+            { src: "/img/icons/ghl.svg", label: "GHL", href: "https://www.gohighlevel.com/" },
+            { src: "/img/icons/google_ads-official.svg", label: "MongoDB", href: "https://www.mongodb.com/" },
+          ], 22)}
+        </ul>
       </div>
     </section>
   );
