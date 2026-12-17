@@ -6,7 +6,6 @@ import SectionProjects from "./components/SectionProjects"
 import SectionContact from "./components/SectionContact"
 import SectionClientProjects from "./components/SectionClientProjects"
 import Footer from "./components/Footer"
-import "./styles/layouts.css"
 
 
 function App() {
@@ -17,9 +16,9 @@ function App() {
         <NavBar/>
         <SectionIntro/>
         <SectionAbout/>
-        <SectionSkills/>
-        <SectionProjects/>
         <SectionClientProjects/>
+        <SectionProjects/>
+        <SectionSkills />
         <SectionContact/>
         <Footer/>
       </div>
