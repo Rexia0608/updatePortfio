@@ -31,46 +31,35 @@ const SectionSkills = () => {
 
   return (
     <section id="skills" ref={ref} className="skills-section">
-      <h5 className="text-center fs-1 text-white">
-        S<span className="text-info">kill</span>s
+      <h5 className="text-center fs-1 text-white">Tools<span className="text-info"> & </span>Technologies
       </h5>
       <div className="skills-lists">
         <ul>
           {renderSkillList([
-            { src: "/img/icons/jQuery.svg", label: "jQuery", href: "https://jquery.com/" },
+            { src: "/img/icons/n8n.svg", label: "N8N", href: "https://n8n.io/" },
+            { src: "/img/icons/wordpress.svg", label: "WordPress", href: "https://wordpress.org/" },
+            { src: "/img/icons/google_ads-official.svg", label: "Google Ads", href: "https://ads.google.com/" },
+            { src: "/img/icons/ghl.svg", label: "GHL", href: "https://www.gohighlevel.com/" },
+            { src: "/img/icons/Figma.svg", label: "Figma", href: "https://www.figma.com/" },
+            { src: "/img/icons/canva.svg", label: "Canva", href: "https://www.canva.com/" },
+          ], 0)}
+        </ul>
+        <ul>
+          {renderSkillList([
             { src: "/img/icons/HTML5.svg", label: "HTML", href: "https://developer.mozilla.org/en-US/docs/Web/HTML" },
             { src: "/img/icons/CSS3.svg", label: "CSS3", href: "https://developer.mozilla.org/en-US/docs/Web/CSS" },
             { src: "/img/icons/JavaScript.svg", label: "JavaScript", href: "https://developer.mozilla.org/en-US/docs/Web/JavaScript" },
-            { src: "/img/icons/CSharp.svg", label: "C Sharp | C#", href: "https://learn.microsoft.com/en-us/dotnet/csharp/" },
-            { src: "/img/icons/Figma.svg", label: "Figma", href: "https://www.figma.com/" },
             { src: "/img/icons/PHP.svg", label: "PHP", href: "https://www.php.net/" },
             { src: "/img/icons/Node.js.svg", label: "Node.js", href: "https://nodejs.org/" },
-          ])}
+          ], 6)}
         </ul>
         <ul>
           {renderSkillList([
-            { src: "/img/icons/NPM.svg", label: "NPM", href: "https://www.npmjs.com/" },
-            { src: "/img/icons/Postman.svg", label: "Postman", href: "https://www.postman.com/" },
-            { src: "/img/icons/ReactBootstrap.svg", label: "ReactBootstrap", href: "https://react-bootstrap.github.io/" },
-            { src: "/img/icons/CodeIgniter.svg", label: "CodeIgniter", href: "https://codeigniter.com/" },
-            { src: "/img/icons/React.svg", label: "React", href: "https://reactjs.org/" },
-            { src: "/img/icons/Bootstrap.svg", label: "Bootstrap", href: "https://getbootstrap.com/" },
-          ], 8)}
-        </ul>
-        <ul>
-          {renderSkillList([
-            { src: "/img/icons/PostgresSQL.svg", label: "PostgresSQL", href: "https://www.postgresql.org/" },
+            { src: "/img/icons/PostgresSQL.svg", label: "Postgres", href: "https://www.postgresql.org/" },
             { src: "/img/icons/MongoDB.svg", label: "MongoDB", href: "https://www.mongodb.com/" },
-            { src: "/img/icons/MySQL.svg", label: "MySQL", href: "https://www.mysql.com/" },
-            { src: "/img/icons/Express.svg", label: "Express.js", href: "https://expressjs.com/" },
-          ], 14)}
-        </ul>
-        <ul>
-          {renderSkillList([
-            { src: "/img/icons/n8n.svg", label: "N8N", href: "https://n8n.io/" },
-            { src: "/img/icons/ghl.svg", label: "GHL", href: "https://www.gohighlevel.com/" },
-            { src: "/img/icons/google_ads-official.svg", label: "MongoDB", href: "https://www.mongodb.com/" },
-          ], 22)}
+            { src: "/img/icons/React.svg", label: "React", href: "https://reactjs.org/" },
+            { src: "/img/icons/Postman.svg", label: "Postman", href: "https://www.postman.com/" },
+          ], 11)}
         </ul>
       </div>
     </section>

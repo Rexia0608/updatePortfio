@@ -5,6 +5,7 @@ import SectionSkills from "./components/SectionSkills"
 import SectionProjects from "./components/SectionProjects"
 import SectionContact from "./components/SectionContact"
 import Footer from "./components/Footer"
+import "./styles/layouts.css"
 
 
 function App() {

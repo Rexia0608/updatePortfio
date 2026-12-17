@@ -33,7 +33,8 @@ const SectionIntro = () => {
         'Website Developer.',
         'CRM & Workflow Automation.',
         'Landing Page Developer.',
-        'Digital Solutions Specialist.'
+        'Digital Solutions Specialist.',
+        'Technical Virtual Assistant.',
       ],
       typeSpeed: 60,
       backSpeed: 30,
